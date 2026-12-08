@@ -2,6 +2,10 @@ On start, Counter, Header, and Page show to be rendering. When pressing add one 
 
 On start, Counter, Header, and Page show to be rendering. When pressing add one button, it shows the counter re-rendering because the setter function of the useState used to change the counter is associated with the button located in the scoreboard.
 
+- Zionn Showers
+- Date - 12/8/26
+- Assignment Name - Game Night
+- We were supposed to make a game website that kept track of our scores using new code that we learned.
 Reviewer: Callen Thomason
 Review: You are missing your readme notes. Name, date, assignment, and what you got done. 
 
